@@ -1,0 +1,26 @@
+{
+  "@wilidy/family-tasks": {
+    "version": "1.2.0",
+    "artifact": {
+      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/family-tasks-v1.2.0/family-tasks-v1.2.0.zip",
+      "sha256": "34b2a5617a090fd37a76f819fea1306aa7775d32a53a14777f651ea95c301701",
+      "size": 19713
+    }
+  },
+  "@wilidy/memory-grade": {
+    "version": "3.1.2",
+    "artifact": {
+      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
+      "sha256": "ffb0565e7a407a883aae30d44af5ea65681f522a2daa2a3fa94b750054a93cc1",
+      "size": 114475
+    }
+  },
+  "@wilidy/memory-converter": {
+    "version": "1.0.0",
+    "artifact": {
+      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-converter-v1.0.0/memory-converter-v1.0.0.zip",
+      "sha256": "35cf352354b6ba0af1f41ee09ecb4021862d80c6bbc09d1b9d328a4836c125d0",
+      "size": 26731
+    }
+  }
+}
