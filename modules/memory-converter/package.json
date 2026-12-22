@@ -1,0 +1,24 @@
+{
+  "name": "@wilidy/memory-converter",
+  "version": "1.0.0",
+  "description": "记忆库版本无损互转：V1 的 memory.sqlite 与 V2 的 database.sqlite 一键互转。V1 的 items/gists/kv/meta 按 chatId 拆成多个 scope 写进 V2 的 bot_memory；反向合并回 V1。字段原样搬运，pin/cls/gua/hits 等扩展字段一个不丢。面板拖拽转换、转前自动备份；纯本地文件操作，不联网。",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "wilidy",
+  "main": "lib/index.mjs",
+  "aurabot": {
+    "displayName": "记忆库版本转换",
+    "category": "tool",
+    "capabilities": [
+      "filesystem",
+      "plugin-internals"
+    ],
+    "minPluginVersion": "2.0.0-beta.48",
+    "api": 3,
+    "platforms": [
+      "*"
+    ],
+    "panel": "./panel.js"
+  }
+}
