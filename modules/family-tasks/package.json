@@ -1,0 +1,25 @@
+{
+  "name": "@wilidy/family-tasks",
+  "version": "1.2.0",
+  "description": "把家人私聊里托付的活收进流水库：能自己办的办了发回，办不了的转交主人点头再做。全本地、不联网；带本地技术日志，重复活先过一遍口径与坑。兼容 AuraBot V2。",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "wilidy",
+  "main": "lib/index.mjs",
+  "aurabot": {
+    "displayName": "家人代办",
+    "category": "manage",
+    "capabilities": [
+      "filesystem",
+      "process",
+      "plugin-internals"
+    ],
+    "minPluginVersion": "2.0.0-beta.48",
+    "api": 3,
+    "platforms": [
+      "*"
+    ],
+    "panel": "./panel.js"
+  }
+}
