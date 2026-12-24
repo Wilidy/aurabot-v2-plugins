@@ -1,0 +1,24 @@
+{
+  "name": "@wilidy/event-calendar",
+  "version": "1.0.4",
+  "description": "每天播报积极意义的节日与纪念日，支持自定义特殊日子（年-月-日循环）、多群/私聊发送、一键配图文（Aurabot默认/自带key）。兼容 Aurabot V2。",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "wilidy",
+  "main": "lib/index.mjs",
+  "aurabot": {
+    "displayName": "事件日历",
+    "category": "manage",
+    "capabilities": [
+      "filesystem",
+      "plugin-internals"
+    ],
+    "minPluginVersion": "2.0.0-beta.48",
+    "api": 3,
+    "platforms": [
+      "*"
+    ],
+    "panel": "./panel.js"
+  }
+}
