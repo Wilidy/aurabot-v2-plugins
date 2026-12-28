@@ -11,8 +11,8 @@
     "version": "3.1.2",
     "artifact": {
       "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
-      "sha256": "ffb0565e7a407a883aae30d44af5ea65681f522a2daa2a3fa94b750054a93cc1",
-      "size": 114475
+      "sha256": "79d69fdbd02510776c7e79be85be16c60e03b6981148f585b9103c4dc9f90067",
+      "size": 114486
     }
   },
   "@wilidy/memory-converter": {
