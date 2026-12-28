@@ -11,8 +11,8 @@
     "version": "3.1.2",
     "artifact": {
       "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
-      "sha256": "ffb0565e7a407a883aae30d44af5ea65681f522a2daa2a3fa94b750054a93cc1",
-      "size": 114475
+      "sha256": "79d69fdbd02510776c7e79be85be16c60e03b6981148f585b9103c4dc9f90067",
+      "size": 114486
     }
   },
   "@wilidy/memory-converter": {
@@ -21,6 +21,14 @@
       "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-converter-v1.0.0/memory-converter-v1.0.0.zip",
       "sha256": "35cf352354b6ba0af1f41ee09ecb4021862d80c6bbc09d1b9d328a4836c125d0",
       "size": 26731
+    }
+  },
+  "@wilidy/event-calendar": {
+    "version": "1.0.4",
+    "artifact": {
+      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/event-calendar-v1.0.4/event-calendar-v1.0.4.zip",
+      "sha256": "15bed9bd0317820e0359ec5f19f29dd0c11c18660508bc254927a17ecc57b55e",
+      "size": 18546
     }
   }
 }
