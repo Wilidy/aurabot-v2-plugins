@@ -8,11 +8,11 @@
     }
   },
   "@wilidy/memory-grade": {
-    "version": "3.1.2",
+    "version": "3.1.3",
     "artifact": {
-      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
-      "sha256": "79d69fdbd02510776c7e79be85be16c60e03b6981148f585b9103c4dc9f90067",
-      "size": 114486
+      "url": "https://github.com/Wilidy/aurabot-v2-plugins/releases/download/memory-grade-v3.1.3/memory-grade-v3.1.3.zip",
+      "sha256": "806e6d68c49655061f6169bc169354b6c2694adf740b4d6dba47780faaa580c5",
+      "size": 145972
     }
   },
   "@wilidy/memory-converter": {
